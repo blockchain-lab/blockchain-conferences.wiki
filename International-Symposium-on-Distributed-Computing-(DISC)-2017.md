@@ -1,5 +1,3 @@
-### International Symposium on Distributed Computing (DISC)
-
 DISC is an International Symposium on Distributed Computing, organized in cooperation with the European Association for Theoretical Computer Science (EATCS).
 
 **Deadline**:
